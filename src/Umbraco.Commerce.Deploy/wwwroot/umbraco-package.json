@@ -1,7 +1,7 @@
 {
   "id": "Umbraco.Commerce.Deploy",
   "name": "Umbraco Commerce Deploy",
-  "version": "19.0.0--rc.1.preview.16.gf583871",
+  "version": "19.0.0--rc.1.preview.0.g5586ed9",
   "allowTelemetry": true,
   "extensions": [
     {
